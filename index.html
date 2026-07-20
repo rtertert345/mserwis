@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M Serwis — Profesjonalny Serwis Samochodowy w Trzebnicy</title>
+<meta name="description" content="M Serwis Trzebnica — kompleksowa naprawa, diagnostyka komputerowa i serwis samochodowy. Mechanik Trzebnica, wymiana oleju, naprawa silnika, zbieżność kół. Umów się na wizytę już dziś.">
+<meta name="keywords" content="Mechanik Trzebnica, Serwis samochodowy Trzebnica, Diagnostyka samochodowa, Wymiana oleju, Naprawa silnika, Naprawa hamulców, Zbieżność kół, Warsztat samochodowy, Naprawa turbiny, Serwis aut">
+<meta property="og:title" content="M Serwis — Profesjonalny Serwis Samochodowy w Trzebnicy">
+<meta property="og:description" content="Kompleksowa naprawa, diagnostyka i obsługa techniczna samochodów wszystkich marek. ul. Kolejowa 6, 55-100 Trzebnica.">
+<meta property="og:type" content="business.business">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://www.mserwis-trzebnica.pl/">
+<meta property="og:image" content="https://www.mserwis-trzebnica.pl/og-image.jpg">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0F172A">
+<link rel="canonical" href="https://www.mserwis-trzebnica.pl/">
+
+<!-- Favicon (inline SVG — swap for /favicon.ico or /favicon.png files if you prefer static assets) -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F172A'/%3E%3Cpath d='M8 20l1.6-6.4A3 3 0 0112.5 11h7a3 3 0 012.9 2.6L24 20' stroke='%23DC2626' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='11' cy='21' r='2' fill='%23DC2626'/%3E%3Ccircle cx='21' cy='21' r='2' fill='%23DC2626'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F172A'/%3E%3Cpath d='M8 20l1.6-6.4A3 3 0 0112.5 11h7a3 3 0 012.9 2.6L24 20' stroke='%23DC2626' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='11' cy='21' r='2' fill='%23DC2626'/%3E%3Ccircle cx='21' cy='21' r='2' fill='%23DC2626'/%3E%3C/svg%3E">
+
+<!-- Preconnects for speed -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="dns-prefetch" href="https://www.google.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Schema.org: LocalBusiness / AutoRepair -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "M Serwis",
+  "image": "https://www.mserwis-trzebnica.pl/og-image.jpg",
+  "@id": "https://www.mserwis-trzebnica.pl/",
+  "url": "https://www.mserwis-trzebnica.pl/",
+  "telephone": "+48000000000",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ul. Kolejowa 6",
+    "addressLocality": "Trzebnica",
+    "postalCode": "55-100",
+    "addressCountry": "PL"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 51.3096,
+    "longitude": 17.0644
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00" }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "127"
+  },
+  "sameAs": [
+    "https://www.facebook.com/",
+    "https://www.instagram.com/"
+  ]
+}
+</script>
+<style>
+  :root{
+    --navy:#0F172A;
+    --navy-2:#16213B;
+    --graphite:#1E293B;
+    --graphite-soft:#334155;
+    --paper:#F6F7FA;
+    --white:#FFFFFF;
+    --red:#DC2626;
+    --red-dim:#B91C1C;
+    --line: rgba(255,255,255,0.10);
+    --ink-soft: rgba(15,23,42,0.62);
+    --radius: 20px;
+    --radius-sm: 14px;
+    --shadow-lg: 0 24px 60px -20px rgba(15,23,42,0.35);
+    --shadow-sm: 0 8px 24px -12px rgba(15,23,42,0.25);
+    --ff-display:'Poppins', sans-serif;
+    --ff-body:'Inter', sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:var(--ff-body);
+    color:var(--graphite);
+    background:var(--paper);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
+  .container{max-width:1180px;margin:0 auto;padding:0 24px;}
+  h1,h2,h3,h4{font-family:var(--ff-display);color:var(--navy);letter-spacing:-0.01em;}
+  .eyebrow{
+    font-family:var(--ff-body);
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--red);
+    display:flex;align-items:center;gap:10px;
+    margin-bottom:14px;
+  }
+  .eyebrow::before{content:'';width:26px;height:2px;background:var(--red);display:inline-block;}
+  .section{padding:110px 0;}
+  .section-head{max-width:640px;margin-bottom:56px;}
+  .section-head h2{font-size:clamp(28px,4vw,42px);font-weight:700;line-height:1.15;}
+  .section-head p{color:var(--ink-soft);font-size:17px;margin-top:14px;}
+  .section-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+  .section-head.center .eyebrow{justify-content:center;}
+  .section-head.center .eyebrow::before{display:none;}
+
+  /* subtle blueprint grid texture, used sparingly on dark sections */
+  .blueprint{
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    font-family:var(--ff-body);font-weight:600;font-size:15px;
+    padding:15px 28px;border-radius:100px;border:1px solid transparent;
+    cursor:pointer;transition:transform .25s ease, box-shadow .25s ease, background .25s ease, border-color .25s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{background:var(--red);color:#fff;box-shadow:0 12px 28px -10px rgba(220,38,38,0.55);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px -10px rgba(220,38,38,0.65);background:var(--red-dim);}
+  .btn-ghost{background:rgba(255,255,255,0.06);color:#fff;border-color:rgba(255,255,255,0.35);backdrop-filter:blur(6px);}
+  .btn-ghost:hover{background:rgba(255,255,255,0.14);transform:translateY(-2px);}
+  .btn-outline-dark{background:transparent;color:var(--navy);border-color:rgba(15,23,42,0.25);}
+  .btn-outline-dark:hover{border-color:var(--navy);background:rgba(15,23,42,0.04);}
+  .btn-sm{padding:10px 18px;font-size:13px;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:1000;
+    padding:20px 0;
+    transition:padding .3s ease, background .3s ease, box-shadow .3s ease;
+  }
+  header .container{display:flex;align-items:center;justify-content:space-between;}
+  header.scrolled{
+    padding:12px 0;
+    background:rgba(15,23,42,0.85);
+    backdrop-filter:blur(14px);
+    box-shadow:0 10px 30px -18px rgba(0,0,0,0.5);
+  }
+  .logo{display:flex;align-items:center;gap:10px;font-family:var(--ff-display);font-weight:700;font-size:20px;color:#fff;}
+  .logo .dot{width:10px;height:10px;border-radius:3px;background:var(--red);display:inline-block;transform:rotate(45deg);}
+  nav.main-nav{display:flex;gap:34px;}
+  nav.main-nav a{color:rgba(255,255,255,0.78);font-size:14.5px;font-weight:500;transition:color .2s ease;position:relative;}
+  nav.main-nav a:hover{color:#fff;}
+  .header-actions{display:flex;align-items:center;gap:14px;}
+  .burger{display:none;width:42px;height:42px;border-radius:10px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);align-items:center;justify-content:center;cursor:pointer;}
+  .burger span{display:block;width:18px;height:2px;background:#fff;position:relative;}
+  .burger span::before,.burger span::after{content:'';position:absolute;left:0;width:18px;height:2px;background:#fff;transition:.2s;}
+  .burger span::before{top:-6px;} .burger span::after{top:6px;}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;min-height:100vh;display:flex;align-items:center;
+    background:
+      linear-gradient(180deg, rgba(15,23,42,0.55) 0%, rgba(15,23,42,0.88) 65%, var(--navy) 100%),
+      url('https://images.unsplash.com/photo-1632823469850-1b7b1e8b7e2f?q=80&w=1920&auto=format&fit=crop') center/cover no-repeat;
+    color:#fff;
+    padding-top:120px;
+  }
+  .hero::after{
+    content:'';position:absolute;inset:0;
+    background-image:linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size:64px 64px;
+    mask-image:linear-gradient(180deg, transparent, rgba(0,0,0,0.5) 40%, transparent 90%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;max-width:760px;}
+  .hero-badge{
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.22);
+    padding:8px 16px;border-radius:100px;font-size:13px;font-weight:500;
+    backdrop-filter:blur(8px);margin-bottom:24px;
+  }
+  .hero-badge .pulse{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.7);animation:pulse 2s infinite;}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.55);}70%{box-shadow:0 0 0 10px rgba(34,197,94,0);}100%{box-shadow:0 0 0 0 rgba(34,197,94,0);}}
+  .hero h1{font-size:clamp(36px,5.4vw,64px);font-weight:800;line-height:1.06;color:#fff;letter-spacing:-0.02em;}
+  .hero h1 em{font-style:normal;color:var(--red);}
+  .hero p.lead{margin-top:22px;font-size:19px;color:rgba(255,255,255,0.82);max-width:560px;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px;}
+  .hero-stats{display:flex;gap:40px;margin-top:64px;flex-wrap:wrap;}
+  .hero-stats div strong{display:block;font-family:var(--ff-display);font-size:30px;font-weight:700;color:#fff;}
+  .hero-stats div span{font-size:13px;color:rgba(255,255,255,0.6);}
+
+  /* ---------- About ---------- */
+  .about{background:var(--white);}
+  .about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:center;}
+  .about-media{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);}
+  .about-media img{height:520px;object-fit:cover;}
+  .about-media-card{
+    position:absolute;bottom:24px;left:24px;right:24px;
+    background:rgba(15,23,42,0.72);backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:var(--radius-sm);padding:20px 22px;color:#fff;
+    display:flex;align-items:center;gap:16px;
+  }
+  .about-media-card strong{font-family:var(--ff-display);font-size:26px;}
+  .about-media-card span{display:block;font-size:12.5px;color:rgba(255,255,255,0.7);}
+  .about-list{margin-top:30px;display:grid;gap:16px;}
+  .about-list li{display:flex;gap:14px;align-items:flex-start;font-size:15.5px;color:var(--graphite-soft);}
+  .about-list li svg{flex:none;width:22px;height:22px;color:var(--red);margin-top:2px;}
+  .about-text p{color:var(--ink-soft);font-size:16.5px;}
+
+  /* ---------- Services ---------- */
+  .services{background:var(--paper);}
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .service-card{
+    background:rgba(255,255,255,0.7);
+    border:1px solid rgba(15,23,42,0.08);
+    backdrop-filter:blur(10px);
+    border-radius:var(--radius);
+    padding:30px 26px;
+    transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  }
+  .service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-sm);border-color:rgba(220,38,38,0.25);}
+  .service-icon{
+    width:52px;height:52px;border-radius:14px;
+    background:linear-gradient(150deg, var(--navy), var(--graphite-soft));
+    display:flex;align-items:center;justify-content:center;margin-bottom:20px;
+  }
+  .service-icon svg{width:26px;height:26px;color:#fff;}
+  .service-card h3{font-size:18px;font-weight:600;margin-bottom:8px;}
+  .service-card p{font-size:14.5px;color:var(--ink-soft);margin-bottom:16px;}
+  .service-link{font-size:13.5px;font-weight:600;color:var(--red);display:inline-flex;align-items:center;gap:6px;}
+  .service-link svg{width:14px;height:14px;transition:transform .2s;}
+  .service-card:hover .service-link svg{transform:translateX(4px);}
+
+  /* ---------- Why us ---------- */
+  .why{
+    background:var(--navy);color:#fff;position:relative;overflow:hidden;
+  }
+  .why::before{
+    content:'';position:absolute;inset:0;
+    background-image:linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size:56px 56px;opacity:.6;
+  }
+  .why .container{position:relative;z-index:1;}
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:rgba(255,255,255,0.08);border-radius:var(--radius);overflow:hidden;margin-top:20px;}
+  .why-item{background:var(--navy-2);padding:34px 30px;transition:background .25s ease;}
+  .why-item:hover{background:rgba(220,38,38,0.14);}
+  .why-item svg{width:28px;height:28px;color:var(--red);margin-bottom:16px;}
+  .why-item h4{color:#fff;font-size:16.5px;font-weight:600;margin-bottom:8px;}
+  .why-item p{color:rgba(255,255,255,0.6);font-size:14px;}
+
+  /* ---------- Process ---------- */
+  .process{background:var(--white);}
+  .process-track{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:10px;}
+  .process-track::before{
+    content:'';position:absolute;top:27px;left:8%;right:8%;height:2px;
+    background:repeating-linear-gradient(90deg, rgba(15,23,42,0.18) 0 10px, transparent 10px 18px);
+  }
+  .process-step{position:relative;padding-top:0;}
+  .process-num{
+    width:56px;height:56px;border-radius:16px;background:var(--navy);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-weight:700;font-size:20px;
+    position:relative;z-index:1;margin-bottom:22px;
+  }
+  .process-step:nth-child(4) .process-num{background:var(--red);}
+  .process-step h4{font-size:16.5px;font-weight:600;margin-bottom:8px;}
+  .process-step p{font-size:14px;color:var(--ink-soft);}
+
+  /* ---------- Reviews ---------- */
+  .reviews{background:var(--paper);}
+  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .review-card{background:#fff;border-radius:var(--radius);padding:28px;border:1px solid rgba(15,23,42,0.06);box-shadow:var(--shadow-sm);}
+  .stars{color:var(--red);font-size:15px;letter-spacing:2px;margin-bottom:14px;}
+  .review-card p{font-size:14.5px;color:var(--graphite-soft);margin-bottom:20px;}
+  .review-author{display:flex;align-items:center;gap:12px;}
+  .review-avatar{width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-weight:600;font-size:14px;}
+  .review-author strong{display:block;font-size:14px;color:var(--navy);}
+  .review-author span{font-size:12.5px;color:var(--ink-soft);}
+  .google-rating{
+    display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+    background:#fff;border:1px solid rgba(15,23,42,0.08);border-radius:100px;
+    padding:12px 20px;width:fit-content;margin-bottom:32px;box-shadow:var(--shadow-sm);
+  }
+  .google-rating strong{font-family:var(--ff-display);font-size:16px;color:var(--navy);}
+  .google-rating span{font-size:13.5px;color:var(--ink-soft);}
+  .google-rating a{font-size:13.5px;font-weight:600;color:var(--red);margin-left:6px;}
+  .reviews-note{margin-top:22px;font-size:13px;color:var(--ink-soft);max-width:640px;}
+  .reviews-note code{background:rgba(15,23,42,0.06);padding:2px 6px;border-radius:5px;font-size:12px;}
+
+  /* ---------- FAQ ---------- */
+  .faq{background:var(--white);}
+  .faq-list{max-width:800px;margin:0 auto;}
+  .faq-item{border-bottom:1px solid rgba(15,23,42,0.1);}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:22px 4px;display:flex;justify-content:space-between;align-items:center;
+    font-family:var(--ff-display);font-size:16.5px;font-weight:600;color:var(--navy);
+  }
+  .faq-q svg{flex:none;width:20px;height:20px;transition:transform .3s ease;color:var(--red);}
+  .faq-item.open .faq-q svg{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+  .faq-a p{padding:0 4px 22px;font-size:15px;color:var(--ink-soft);max-width:680px;}
+
+  /* ---------- Contact ---------- */
+  .contact{background:var(--navy);color:#fff;position:relative;}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;}
+  .contact-card{
+    background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);
+    backdrop-filter:blur(10px);border-radius:var(--radius);padding:34px;
+  }
+  .contact-row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,0.1);}
+  .contact-row:last-of-type{border-bottom:none;}
+  .contact-row svg{width:20px;height:20px;color:var(--red);flex:none;margin-top:2px;}
+  .contact-row strong{display:block;font-size:14.5px;color:#fff;}
+  .contact-row span{font-size:13.5px;color:rgba(255,255,255,0.6);}
+  .contact-cta{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap;}
+  .map-frame{border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,0.14);min-height:340px;}
+  .map-frame iframe{width:100%;height:100%;min-height:340px;border:0;filter:grayscale(0.15);}
+
+  form.booking{display:grid;gap:14px;margin-top:22px;}
+  form.booking .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  form.booking label{font-size:12.5px;color:rgba(255,255,255,0.6);display:block;margin-bottom:6px;}
+  form.booking input, form.booking select, form.booking textarea{
+    width:100%;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.18);
+    border-radius:10px;padding:12px 14px;color:#fff;font-family:var(--ff-body);font-size:14.5px;
+    transition:border-color .2s ease, background .2s ease;
+  }
+  form.booking input::placeholder, form.booking textarea::placeholder{color:rgba(255,255,255,0.4);}
+  form.booking input:focus, form.booking select:focus, form.booking textarea:focus{
+    outline:none;border-color:var(--red);background:rgba(255,255,255,0.1);
+  }
+  form.booking .field-error{font-size:12px;color:#fca5a5;min-height:14px;margin-top:4px;}
+  .form-status{font-size:13.5px;margin-top:6px;color:#86efac;display:none;}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy-2);color:rgba(255,255,255,0.7);padding:60px 0 26px;border-top:1px solid rgba(255,255,255,0.08);}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,0.08);}
+  .footer-grid h5{color:#fff;font-family:var(--ff-display);font-size:14px;font-weight:600;margin-bottom:16px;letter-spacing:.03em;text-transform:uppercase;}
+  .footer-grid ul li{margin-bottom:10px;font-size:14px;}
+  .footer-grid ul li a:hover{color:#fff;}
+  .footer-brand p{font-size:14px;margin:16px 0 20px;max-width:280px;color:rgba(255,255,255,0.55);}
+  .social-row{display:flex;gap:10px;}
+  .social-row a{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:center;transition:background .2s ease;}
+  .social-row a:hover{background:var(--red);}
+  .social-row svg{width:16px;height:16px;}
+  .footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:26px;font-size:13px;flex-wrap:wrap;gap:10px;}
+
+  /* ---------- Back to top ---------- */
+  .to-top{
+    position:fixed;bottom:26px;right:26px;width:48px;height:48px;border-radius:14px;
+    background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 12px 26px -8px rgba(220,38,38,0.6);cursor:pointer;z-index:900;
+    opacity:0;pointer-events:none;transform:translateY(12px);transition:all .3s ease;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+  .whatsapp-btn{
+    position:fixed;bottom:26px;left:26px;width:54px;height:54px;border-radius:50%;
+    background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 12px 26px -8px rgba(37,211,102,0.65);z-index:900;transition:transform .25s ease;
+  }
+  .whatsapp-btn:hover{transform:translateY(-3px) scale(1.05);}
+  @media (max-width:720px){ .whatsapp-btn{width:48px;height:48px;bottom:20px;left:20px;} .to-top{bottom:20px;right:20px;} }
+
+  /* ---------- Scroll reveal ---------- */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease, transform .7s ease;}
+  .reveal.visible{opacity:1;transform:translateY(0);}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important;transition:none !important;}
+    .reveal{opacity:1;transform:none;}
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1024px){
+    .about-grid{grid-template-columns:1fr;}
+    .about-media img{height:380px;}
+    .services-grid{grid-template-columns:repeat(2,1fr);}
+    .why-grid{grid-template-columns:repeat(2,1fr);}
+    .process-track{grid-template-columns:repeat(2,1fr);row-gap:36px;}
+    .process-track::before{display:none;}
+    .reviews-grid{grid-template-columns:repeat(2,1fr);}
+    .contact-grid{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;row-gap:32px;}
+  }
+  @media (max-width:720px){
+    nav.main-nav{
+      position:fixed;top:0;right:-100%;width:78%;height:100vh;
+      background:var(--navy);flex-direction:column;padding:100px 32px 40px;gap:26px;
+      transition:right .35s ease;box-shadow:-20px 0 40px rgba(0,0,0,0.3);
+    }
+    nav.main-nav.open{right:0;}
+    .burger{display:flex;}
+    .header-actions .btn-primary{display:none;}
+    .hero{padding-top:110px;}
+    .hero-stats{gap:26px;}
+    .services-grid, .why-grid, .reviews-grid{grid-template-columns:1fr;}
+    .process-track{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    form.booking .row2{grid-template-columns:1fr;}
+    .section{padding:76px 0;}
+  }
+</style>
+
+<!-- Google Analytics 4 — replace G-XXXXXXXXXX with your real Measurement ID -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header id="siteHeader">
+  <div class="container">
+    <a href="#hero" class="logo"><span class="dot"></span>M Serwis</a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#about">O firmie</a>
+      <a href="#services">Usługi</a>
+      <a href="#why">Dlaczego my</a>
+      <a href="#process">Jak pracujemy</a>
+      <a href="#reviews">Opinie</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Kontakt</a>
+    </nav>
+    <div class="header-actions">
+      <a href="tel:+48000000000" class="btn btn-ghost btn-sm">Zadzwoń</a>
+      <a href="#contact" class="btn btn-primary btn-sm">Umów wizytę</a>
+      <div class="burger" id="burger"><span></span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <div class="container hero-inner">
+    <div class="hero-badge"><span class="pulse"></span>Przyjmujemy nowych klientów w tym tygodniu</div>
+    <h1>M Serwis — profesjonalny <em>serwis samochodowy</em> w Trzebnicy</h1>
+    <p class="lead">Kompleksowa naprawa, diagnostyka komputerowa i techniczna obsługa samochodów wszystkich marek. Rzetelnie, szybko i w uczciwej cenie.</p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn btn-primary">Zapisz się na diagnostykę</a>
+      <a href="tel:+48000000000" class="btn btn-ghost">📞 Zadzwoń teraz</a>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=ul.+Kolejowa+6,+55-100+Trzebnica" target="_blank" rel="noopener" class="btn btn-ghost">📍 Wyznacz trasę</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>15+ lat</strong><span>doświadczenia w branży</span></div>
+      <div><strong>4000+</strong><span>naprawionych pojazdów</span></div>
+      <div><strong>4.9 / 5</strong><span>średnia ocena klientów</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section about" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?q=80&w=900&auto=format&fit=crop" alt="Warsztat M Serwis w Trzebnicy" loading="lazy" width="900" height="520">
+      <div class="about-media-card">
+        <div><strong>15+</strong><span>lat na rynku</span></div>
+        <div style="flex:1;height:1px;background:rgba(255,255,255,0.2);"></div>
+        <div><strong>100%</strong><span>zaangażowania</span></div>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <div class="eyebrow">O firmie</div>
+      <h2>Warsztat, który traktuje Twoje auto jak własne</h2>
+      <p>M Serwis to lokalny warsztat samochodowy w Trzebnicy, który od lat łączy doświadczenie mechaników z nowoczesnym podejściem do diagnostyki i naprawy. Pracujemy na profesjonalnym sprzęcie, a każde zlecenie traktujemy indywidualnie — bez pośpiechu i bez ukrytych kosztów.</p>
+      <ul class="about-list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Wieloletnie doświadczenie i setki zadowolonych klientów z Trzebnicy i okolic</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Profesjonalny sprzęt diagnostyczny najnowszej generacji</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Indywidualne podejście do każdego pojazdu i klienta</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Uczciwa wycena — znasz koszt naprawy, zanim ją zaczniemy</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Pełna odpowiedzialność za jakość wykonanej usługi</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Nasze usługi</div>
+      <h2>Wszystko, czego potrzebuje Twoje auto — pod jednym dachem</h2>
+      <p>Od podstawowej wymiany oleju po zaawansowaną diagnostykę komputerową. Sprawdź pełen zakres usług naszego warsztatu.</p>
+    </div>
+    <div class="services-grid" id="servicesGrid"></div>
+  </div>
+</section>
+
+<!-- ================= WHY US ================= -->
+<section class="section why blueprint" id="why">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Dlaczego my</div>
+      <h2 style="color:#fff;">Powody, dla których klienci wracają do M Serwis</h2>
+    </div>
+    <div class="why-grid reveal">
+      <div class="why-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 4v5"/></svg>
+        <h4>Nowoczesna diagnostyka</h4>
+        <p>Precyzyjne wykrywanie usterek dzięki sprzętowi najnowszej generacji.</p>
+      </div>
+      <div class="why-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0116 0v1"/></svg>
+        <h4>Doświadczeni mechanicy</h4>
+        <p>Zespół specjalistów z wieloletnią praktyką przy autach różnych marek.</p>
+      </div>
+      <div class="why-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1z"/></svg>
+        <h4>Uczciwe ceny</h4>
+        <p>Przejrzysty cennik i wycena ustalana przed rozpoczęciem naprawy.</p>
+      </div>
+      <div class="why-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <h4>Szybki czas naprawy</h4>
+        <p>Sprawna organizacja pracy pozwala oddać auto bez zbędnych opóźnień.</p>
+      </div>
+      <div class="why-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/></svg>
+        <h4>Gwarancja jakości</h4>
+        <p>Stoimy za jakością każdej wykonanej usługi i użytych części.</p>
+      </div>
+      <div class="why-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <h4>Indywidualne podejście</h4>
+        <p>Każdy klient i każde auto to dla nas osobny, dokładnie rozpatrzony przypadek.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="section process" id="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Jak pracujemy</div>
+      <h2>Cztery kroki do naprawionego auta</h2>
+    </div>
+    <div class="process-track reveal">
+      <div class="process-step">
+        <div class="process-num">01</div>
+        <h4>Zapis</h4>
+        <p>Umawiasz wizytę telefonicznie lub przez formularz na stronie — wybierasz dogodny termin.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">02</div>
+        <h4>Diagnostyka</h4>
+        <p>Sprawdzamy pojazd na profesjonalnym sprzęcie i dokładnie ustalamy przyczynę usterki.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">03</div>
+        <h4>Ustalenie kosztów</h4>
+        <p>Przedstawiamy wycenę naprawy i uzgadniamy zakres prac przed ich rozpoczęciem.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">04</div>
+        <h4>Naprawa i odbiór</h4>
+        <p>Wykonujemy naprawę i oddajemy w pełni sprawny, przetestowany samochód.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="section reviews" id="reviews">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Opinie klientów</div>
+      <h2>Co mówią o nas kierowcy z Trzebnicy</h2>
+    </div>
+    <div class="google-rating reveal" id="googleRating">
+      <img alt="Google" width="20" height="20" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='%23FFC107' d='M43.6 20.5H42V20H24v8h11.3C33.7 32.9 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.1 8 3l5.7-5.7C34.5 6.1 29.5 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.7-.4-3.5z'/%3E%3Cpath fill='%23FF3D00' d='M6.3 14.7l6.6 4.8C14.7 16 19 13 24 13c3.1 0 5.8 1.1 8 3l5.7-5.7C34.5 6.1 29.5 4 24 4 16.1 4 9.2 8.3 6.3 14.7z'/%3E%3Cpath fill='%234CAF50' d='M24 44c5.3 0 10.2-2 13.9-5.4l-6.4-5.4C29.4 34.9 26.8 36 24 36c-5.3 0-9.7-3.5-11.3-8.3l-6.5 5C9.1 39.6 16 44 24 44z'/%3E%3Cpath fill='%231976D2' d='M43.6 20.5H42V20H24v8h11.3c-.8 2.3-2.3 4.2-4.3 5.5l6.4 5.4C40.4 36.4 44 30.9 44 24c0-1.3-.1-2.7-.4-3.5z'/%3E%3C/svg%3E">
+      <strong>4,9</strong>
+      <span class="stars" style="margin:0;font-size:14px;">★★★★★</span>
+      <span>na podstawie 127 opinii Google</span>
+      <a href="https://www.google.com/maps/place/?q=place_id:REPLACE_WITH_YOUR_PLACE_ID" target="_blank" rel="noopener">Zobacz wszystkie opinie →</a>
+    </div>
+    <div class="reviews-grid" id="reviewsGrid"></div>
+    <p class="reviews-note">Przykładowe opinie poniżej ilustrują wygląd sekcji. Aby wyświetlić prawdziwe, aktualne opinie z Twojej wizytówki Google, podłącz Google Places API (patrz komentarz <code>loadGoogleReviews()</code> w kodzie) i podaj swój <code>Place ID</code> oraz klucz API.</p>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section faq" id="faq">
+  <div class="container">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+      <div class="eyebrow">Najczęstsze pytania</div>
+      <h2>Wszystko, co warto wiedzieć przed wizytą</h2>
+    </div>
+    <div class="faq-list reveal" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section contact blueprint" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="color:#f87171;">Kontakt</div>
+      <h2 style="color:#fff;">Zapisz się na diagnostykę już dziś</h2>
+      <p style="color:rgba(255,255,255,0.6);">Zadzwoń, napisz lub wypełnij formularz — odezwiemy się najszybciej, jak to możliwe.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="contact-card">
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div><strong>M Serwis</strong><span>ul. Kolejowa 6, 55-100 Trzebnica, Polska</span></div>
+          </div>
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.68 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.32 1.85.55 2.81.68A2 2 0 0122 16.92z"/></svg>
+            <div><strong>Telefon</strong><span><a href="tel:+48000000000">+48 000 000 000</a></span></div>
+          </div>
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+            <div><strong>E-mail</strong><span><a href="mailto:kontakt@mserwis.pl">kontakt@mserwis.pl</a></span></div>
+          </div>
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            <div><strong>Godziny otwarcia</strong><span>Pon–Pt: 8:00–18:00, Sob: 9:00–14:00</span></div>
+          </div>
+          <div class="contact-cta">
+            <a href="tel:+48000000000" class="btn btn-primary btn-sm">Zadzwoń</a>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=ul.+Kolejowa+6,+55-100+Trzebnica" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Wyznacz trasę</a>
+          </div>
+        </div>
+
+        <!-- Formspree (or any similar form-to-email service) delivers submissions straight to your inbox with no backend code.
+             1) Create a free form at https://formspree.io, 2) replace YOUR_FORM_ID below with the ID it gives you. -->
+        <form class="booking" id="bookingForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+          <div class="row2">
+            <div>
+              <label for="fname">Imię i nazwisko</label>
+              <input type="text" id="fname" name="fname" placeholder="Jan Kowalski" required>
+              <div class="field-error" data-error-for="fname"></div>
+            </div>
+            <div>
+              <label for="fphone">Telefon</label>
+              <input type="tel" id="fphone" name="fphone" placeholder="+48 600 000 000" required>
+              <div class="field-error" data-error-for="fphone"></div>
+            </div>
+          </div>
+          <div>
+            <label for="fservice">Rodzaj usługi</label>
+            <select id="fservice" name="fservice">
+              <option>Diagnostyka komputerowa</option>
+              <option>Wymiana oleju</option>
+              <option>Naprawa silnika</option>
+              <option>Naprawa hamulców</option>
+              <option>Zbieżność kół</option>
+              <option>Inna usługa</option>
+            </select>
+          </div>
+          <div>
+            <label for="fmsg">Wiadomość (opcjonalnie)</label>
+            <textarea id="fmsg" name="fmsg" rows="3" placeholder="Opisz krótko problem z autem..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Wyślij zgłoszenie</button>
+          <div class="form-status" id="formStatus">Dziękujemy! Skontaktujemy się z Tobą wkrótce.</div>
+        </form>
+      </div>
+
+      <!-- This free iframe embed needs no API key and works immediately.
+           If you'd rather use the full Google Maps JavaScript API (custom marker icon,
+           info window, styled map), request a key at https://console.cloud.google.com,
+           then load: <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_KEY"></script>
+           and replace this iframe with a <div id="map"></div> initialized in JS. -->
+      <div class="map-frame reveal">
+        <iframe src="https://www.google.com/maps?q=ul.+Kolejowa+6,+55-100+Trzebnica,+Polska&output=embed" loading="lazy" decoding="async" referrerpolicy="no-referrer-when-downgrade" title="Mapa M Serwis Trzebnica"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="logo"><span class="dot"></span>M Serwis</a>
+        <p>Profesjonalny serwis samochodowy w Trzebnicy. Diagnostyka, naprawa i obsługa techniczna aut wszystkich marek.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 10-11.5 9.9v-7H8v-2.9h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.3c-1.2 0-1.6.8-1.6 1.6v1.9H16l-.4 2.9h-2.1v7A10 10 0 0022 12z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Nawigacja</h5>
+        <ul>
+          <li><a href="#about">O firmie</a></li>
+          <li><a href="#services">Usługi</a></li>
+          <li><a href="#reviews">Opinie</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Usługi</h5>
+        <ul>
+          <li><a href="#services">Diagnostyka komputerowa</a></li>
+          <li><a href="#services">Naprawa silnika</a></li>
+          <li><a href="#services">Wymiana oleju</a></li>
+          <li><a href="#services">Zbieżność kół</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Kontakt</h5>
+        <ul>
+          <li>ul. Kolejowa 6</li>
+          <li>55-100 Trzebnica, Polska</li>
+          <li><a href="tel:+48000000000">+48 000 000 000</a></li>
+          <li><a href="mailto:kontakt@mserwis.pl">kontakt@mserwis.pl</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> M Serwis. Wszelkie prawa zastrzeżone.</span>
+      <span>ul. Kolejowa 6, 55-100 Trzebnica</span>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-btn" href="https://wa.me/48000000000?text=Dzie%C5%84%20dobry%2C%20chcia%C5%82(a)bym%20um%C3%B3wi%C4%87%20wizyt%C4%99%20w%20M%20Serwis" target="_blank" rel="noopener" aria-label="Napisz na WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor"><path d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.5.7 4.8 2 6.8L3 29l6.9-2.2c1.9 1.1 4.1 1.7 6.4 1.7 7 0 12.7-5.6 12.7-12.5S23 3 16 3zm0 22.7c-2.1 0-4-.6-5.7-1.6l-.4-.2-4.1 1.3 1.3-4-.3-.4a10.1 10.1 0 01-1.8-5.8C5 9.9 9.9 5.3 16 5.3S27 9.9 27 15.6 22.1 25.7 16 25.7zm5.9-7.6c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2s-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 01-2.4-1.5 9 9 0 01-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.1.2 2.1 3.3 5.2 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg>
+</a>
+
+<div class="to-top" id="toTop" role="button" aria-label="Do góry">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</div>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ---------- Header scroll state ---------- */
+const header = document.getElementById('siteHeader');
+const toTop = document.getElementById('toTop');
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  header.classList.toggle('scrolled', y > 30);
+  toTop.classList.toggle('show', y > 500);
+});
+toTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+/* ---------- Mobile nav ---------- */
+const burger = document.getElementById('burger');
+const mainNav = document.getElementById('mainNav');
+burger.addEventListener('click', () => mainNav.classList.toggle('open'));
+mainNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mainNav.classList.remove('open')));
+
+/* ---------- Scroll reveal ---------- */
+const revealEls = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target); } });
+}, {threshold:0.15});
+revealEls.forEach(el => io.observe(el));
+
+/* ---------- Services data ---------- */
+const services = [
+  {icon:'<path d="M9 3v4M15 3v4M4 9h16M6 9v10a2 2 0 002 2h8a2 2 0 002-2V9"/>', title:'Diagnostyka komputerowa', text:'Precyzyjne wykrywanie usterek elektroniki i mechaniki na nowoczesnym sprzęcie.'},
+  {icon:'<path d="M12 2C7 2 4 6 4 10c0 5 5 9 8 12 3-3 8-7 8-12 0-4-3-8-8-8z"/><circle cx="12" cy="10" r="2.5"/>', title:'Naprawa silnika', text:'Kompleksowa diagnostyka i naprawa jednostek napędowych wszystkich typów.'},
+  {icon:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/>', title:'Naprawa turbosprężarek', text:'Regeneracja i wymiana turbin wraz z pełną diagnostyką układu doładowania.'},
+  {icon:'<circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M5 17h-.5A1.5 1.5 0 013 15.5V13l2-5h8l3 4h2a1 1 0 011 1v3.5a1.5 1.5 0 01-1.5 1.5H19M9 17h6"/>', title:'Układ hamulcowy', text:'Przegląd, wymiana klocków, tarcz i płynu hamulcowego dla pełnego bezpieczeństwa.'},
+  {icon:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>', title:'Układ kierowniczy', text:'Naprawa i regulacja układu kierowniczego dla precyzyjnego prowadzenia auta.'},
+  {icon:'<path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z"/>', title:'Układ napędowy', text:'Diagnostyka i naprawa przekładni, sprzęgła oraz elementów napędu.'},
+  {icon:'<rect x="4" y="8" width="16" height="8" rx="2"/><path d="M8 8V6a2 2 0 012-2h4a2 2 0 012 2v2"/>', title:'Czyszczenie przepustnicy', text:'Usuwanie osadów poprawiające pracę silnika i reakcję na gaz.'},
+  {icon:'<path d="M3 12h4l2-6 4 12 2-6h6"/>', title:'Czyszczenie przepływomierza', text:'Serwis czujnika masowego przepływu powietrza dla prawidłowego spalania.'},
+  {icon:'<path d="M6 3h9l3 3v15H6z"/><path d="M12 3v6h6"/>', title:'Obsługa układu paliwowego', text:'Czyszczenie i naprawa wtryskiwaczy, pompy oraz filtrów paliwa.'},
+  {icon:'<path d="M12 3v6M12 13v8M8 21h8"/><circle cx="12" cy="10" r="3"/>', title:'Wymiana oleju', text:'Szybka i fachowa wymiana oleju silnikowego wraz z filtrem.'},
+  {icon:'<rect x="5" y="4" width="14" height="16" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/>', title:'Wymiana filtrów', text:'Filtry oleju, powietrza, paliwa i kabinowe — dobrane do Twojego auta.'},
+  {icon:'<path d="M4 17l4-10h8l4 10"/><path d="M8 17v2M16 17v2"/>', title:'Geometria kół', text:'Regulacja zbieżności i kąta ustawienia kół dla równomiernego zużycia opon.'},
+  {icon:'<path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/>', title:'Montaż haków holowniczych', text:'Profesjonalny montaż i konfiguracja instalacji haka holowniczego.'},
+  {icon:'<path d="M3 6h18M3 12h18M3 18h18"/>', title:'Przeglądy techniczne', text:'Kompleksowy przegląd stanu technicznego pojazdu przed podróżą lub badaniem.'},
+  {icon:'<path d="M12 3l9 4-9 4-9-4 9-4zM3 12l9 4 9-4M3 16l9 4 9-4"/>', title:'Przegląd sezonowy', text:'Przygotowanie auta do zimy lub lata — płyny, opony, klimatyzacja, oświetlenie.'},
+];
+const grid = document.getElementById('servicesGrid');
+grid.innerHTML = services.map(s => `
+  <div class="service-card">
+    <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${s.icon}</svg></div>
+    <h3>${s.title}</h3>
+    <p>${s.text}</p>
+    <a href="#contact" class="service-link">Dowiedz się więcej <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+`).join('');
+
+/* ---------- Reviews data ---------- */
+const reviews = [
+  {name:'Tomasz W.', text:'Szybka diagnostyka i konkretna wycena bez naciągania. Auto oddane na czas, silnik chodzi jak nowy.'},
+  {name:'Agnieszka K.', text:'Bardzo miła obsługa i fachowe podejście. Wreszcie serwis, któremu mogę zaufać w 100%.'},
+  {name:'Michał S.', text:'Naprawa turbiny przeprowadzona perfekcyjnie, auto ciągnie lepiej niż przed awarią.'},
+  {name:'Katarzyna P.', text:'Zawsze wyjaśniają, co dokładnie było naprawiane i dlaczego. Doceniam tę przejrzystość.'},
+  {name:'Paweł D.', text:'Zbieżność kół zrobiona precyzyjnie, auto jedzie teraz idealnie prosto. Polecam każdemu.'},
+  {name:'Marta N.', text:'Sezonowy przegląd przed zimą — wszystko sprawdzone, uczciwa cena, miła atmosfera.'},
+];
+document.getElementById('reviewsGrid').innerHTML = reviews.map(r => `
+  <div class="review-card">
+    <div class="stars">★★★★★</div>
+    <p>„${r.text}”</p>
+    <div class="review-author">
+      <div class="review-avatar">${r.name.split(' ').map(w=>w[0]).join('')}</div>
+      <div><strong>${r.name}</strong><span>Klient M Serwis</span></div>
+    </div>
+  </div>
+`).join('');
+
+/* ---------- FAQ ---------- */
+const faqs = [
+  {q:'Ile trwa diagnostyka komputerowa?', a:'W większości przypadków pełna diagnostyka komputerowa zajmuje od 30 do 60 minut, w zależności od zgłaszanego problemu.'},
+  {q:'Czy trzeba się wcześniej umawiać?', a:'Zalecamy wcześniejszy zapis telefoniczny lub przez formularz na stronie — pozwala to uniknąć oczekiwania i zaplanować czas naprawy.'},
+  {q:'Czy mogę przywieźć własne części?', a:'Tak, akceptujemy części dostarczone przez klienta. W razie potrzeby doradzimy, czy dana część jest odpowiednia do naprawy.'},
+  {q:'Na jakie prace udzielana jest gwarancja?', a:'Na wykonane usługi i zamontowane części udzielamy gwarancji — jej długość zależy od rodzaju wykonanej naprawy.'},
+];
+document.getElementById('faqList').innerHTML = faqs.map((f,i) => `
+  <div class="faq-item" data-i="${i}">
+    <button class="faq-q" type="button">${f.q}
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+    </button>
+    <div class="faq-a"><p>${f.a}</p></div>
+  </div>
+`).join('');
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.faq-item');
+    const answer = item.querySelector('.faq-a');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(o => { o.classList.remove('open'); o.querySelector('.faq-a').style.maxHeight = null; });
+    if(!isOpen){ item.classList.add('open'); answer.style.maxHeight = answer.scrollHeight + 'px'; }
+  });
+});
+
+/* ---------- Booking form validation ---------- */
+const form = document.getElementById('bookingForm');
+const status = document.getElementById('formStatus');
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  let valid = true;
+  const name = form.fname.value.trim();
+  const phone = form.fphone.value.trim();
+  const nameErr = form.querySelector('[data-error-for="fname"]');
+  const phoneErr = form.querySelector('[data-error-for="fphone"]');
+  nameErr.textContent = ''; phoneErr.textContent = '';
+
+  if(name.length < 2){ nameErr.textContent = 'Podaj imię i nazwisko.'; valid = false; }
+  const phonePattern = /^[+0-9 ()-]{7,}$/;
+  if(!phonePattern.test(phone)){ phoneErr.textContent = 'Podaj poprawny numer telefonu.'; valid = false; }
+  if(!valid) return;
+
+  const submitBtn = form.querySelector('button[type="submit"]');
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Wysyłanie...';
+
+  try{
+    // Sends the booking straight to your inbox once a real Formspree (or similar) endpoint is set in the form's action= above.
+    const res = await fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    });
+    if(res.ok){
+      status.textContent = 'Dziękujemy! Skontaktujemy się z Tobą wkrótce.';
+      status.style.color = '#86efac';
+    } else {
+      status.textContent = 'Nie udało się wysłać. Zadzwoń do nas bezpośrednio: +48 000 000 000.';
+      status.style.color = '#fca5a5';
+    }
+  } catch(err){
+    status.textContent = 'Nie udało się wysłać. Zadzwoń do nas bezpośrednio: +48 000 000 000.';
+    status.style.color = '#fca5a5';
+  }
+
+  status.style.display = 'block';
+  form.reset();
+  submitBtn.disabled = false;
+  submitBtn.textContent = 'Wyślij zgłoszenie';
+  setTimeout(() => status.style.display = 'none', 6000);
+});
+
+/* ---------- Google Reviews (optional live integration) ----------
+   Google's Places API cannot be called securely from client-side JS with a
+   restricted key (it exposes billing), so real live reviews need either:
+   1) A small serverless function (Cloud Function / Vercel API route) that calls
+      Places Details (fields=reviews) server-side and returns JSON to this page, or
+   2) A ready-made embed widget (e.g. Elfsight, Trustmary, EmbedSocial, Reviews Widget for Google).
+   Once you have a JSON endpoint, wire it up like this:
+
+   async function loadGoogleReviews(){
+     const res = await fetch('/api/google-reviews'); // your own serverless endpoint
+     const data = await res.json(); // [{author, rating, text}, ...]
+     document.getElementById('reviewsGrid').innerHTML = data.map(r => `
+       <div class="review-card">
+         <div class="stars">${'★'.repeat(r.rating)}</div>
+         <p>„${r.text}”</p>
+         <div class="review-author"><strong>${r.author}</strong></div>
+       </div>`).join('');
+   }
+   // loadGoogleReviews();
+*/
+</script>
+</body>
+</html>
